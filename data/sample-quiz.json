@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Which study technique strengthens long-term memory by actively retrieving information instead of passively rereading?",
+    "options": [
+      "Highlighting",
+      "Active Recall",
+      "Passive Copying",
+      "Cramming"
+    ],
+    "answer": 1,
+    "explanation": "Active recall forces the brain to retrieve knowledge, creating stronger neural pathways."
+  },
+  {
+    "question": "What is the main principle behind Spaced Repetition?",
+    "options": [
+      "Studying everything in one marathon session",
+      "Reviewing material at increasing time intervals",
+      "Reading only summaries",
+      "Avoiding practice tests"
+    ],
+    "answer": 1,
+    "explanation": "Reviewing right before you are about to forget interrupts the forgetting curve."
+  }
+]
