@@ -1,40 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aplicativo de estudo gratuito, calmo e previsível, pensado para pessoas autistas e com TDAH.">
   <title>Open Study Engine</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="container">
-    <header>
-      <h1>Open Study Engine</h1>
-      <p>Active recall quizzes & focused study timer</p>
-    </header>
-
-    <section class="card timer-card">
-      <h2>Focus Timer</h2>
-      <div id="timer-display">25:00</div>
-      <div class="controls">
-        <button id="start-btn">Start</button>
-        <button id="pause-btn">Pause</button>
-        <button id="reset-btn">Reset</button>
-      </div>
-    </section>
-
-    <section class="card quiz-card">
-      <div class="quiz-header">
-        <h2>Active Recall Quiz</h2>
-        <span id="score-badge">Score: 0 / 0</span>
-      </div>
-      <p id="question-text">Loading questions...</p>
-      <div id="options-container" class="options"></div>
-      <p id="feedback" class="feedback"></p>
-      <button id="next-btn" class="hidden">Next Question</button>
-    </section>
-  </main>
-
+  <a class="skip" href="#main" data-t="skip"></a>
+  <header class="top">
+    <strong class="brand">Open Study Engine</strong>
+    <nav id="nav" aria-label="Menu">
+      <button data-view="home" data-t="navHome"></button>
+      <button data-view="focus" data-t="navFocus"></button>
+      <button data-view="decks" data-t="navDecks"></button>
+      <button data-view="settings" data-t="navSettings"></button>
+    </nav>
+  </header>
+  <p id="notice" class="notice" role="status" aria-live="polite" hidden></p>
+  <main id="main" tabindex="-1"></main>
+  <noscript>Este aplicativo precisa de JavaScript. / This app needs JavaScript.</noscript>
+  <script src="i18n.js"></script>
+  <script src="scheduler.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

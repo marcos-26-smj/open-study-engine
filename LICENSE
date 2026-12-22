@@ -1,19 +1,21 @@
-### 2. Criar o `CONTRIBUTING.md`
-Projetos open source sérios sempre têm um guia de contribuição. Na raiz do repositório, clique em **`+`** > **Criar novo arquivo**, dê o nome `CONTRIBUTING.md`, cole o texto abaixo e salve:
+MIT License
 
-```markdown
-# Contributing to Open Study Engine
+Copyright (c) 2026 marcos-26-smj
 
-Thank you for your interest in making exam preparation more accessible and neuro-inclusive!
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-## How You Can Help
-- **Code & Accessibility:** Improve WCAG compliance, keyboard navigation, or implement roadmap features (SM-2, PWA, CSV/Anki importers).
-- **Open Question Banks:** Submit study decks in JSON format inside `/data` for public exams, computer science, law, or general education.
-- **Documentation & Translations:** Help expand bilingual guides (English, Portuguese, Spanish, etc.).
-- **Bug Reports & Feedback:** Open an issue describing sensory, usability, or functional improvements.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-## Pull Request Process
-1. Fork the repository and create a new branch (`git checkout -b feat/your-feature`).
-2. Keep the core zero-dependency (vanilla HTML, CSS, and JS) so anyone can host it on GitHub Pages.
-3. Test your changes locally in a browser.
-4. Open a Pull Request with a clear description of what changed and why.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
